@@ -1,6 +1,8 @@
 Hyku Knapsack “decorators” are light-weight Ruby files that monkey-patch, extend, or override behavior in Hyku and its dependencies without touching the upstream code.  Done well, they let you keep your custom logic in your knapsack while making future Hyku upgrades easy.
 
-Below is a living set of best-practice guidelines you can drop into the project wiki.  They are informed by how Hyku Knapsack already autoloads files ending in `_decorator.rb`. See examples like [`controller_decorator.rb`](https://github.com/samvera/hyku/blob/v6.2.0.rc1/app/controllers/concerns/blacklight/controller_decorator.rb) in Hyku.
+Below is a living set of best-practice guidelines you can drop into the project wiki. They are informed by how Hyku Knapsack autoloads any file whose name ends in `_decorator.rb`. For illustrative examples, see both:
+This repository’s [app/services/hyrax/simple_schema_loader_decorator.rb](https://github.com/samvera-labs/hyku_knapsack/blob/main/app/services/hyrax/simple_schema_loader_decorator.rb) (which overrides Hyrax), and
+Hyku’s own [app/controllers/concerns/blacklight/controller_decorator.rb](https://github.com/samvera/hyku/blob/v6.2.0.rc1/app/controllers/concerns/blacklight/controller_decorator.rb) (which overrides blacklight).
 
 --------------------------------------------------
 Decorators & Overrides – Best Practices
